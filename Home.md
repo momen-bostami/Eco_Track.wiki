@@ -1,10 +1,12 @@
-**###  Project Description**
+**# Project Description**
 Node.js, MySQL, Postman, and PHPMyAdmin were used in the development of EcoTrack, a comprehensive platform for environmental monitoring and reporting. A thorough explanation of the technologies employed, the development process, and the important choices made throughout EcoTrack's implementation are given in this part.
-**### Development Process**
+
+**## Development Process**
+
 **# 1. Technology Selection**
 The choice of Node.js we've written before codes in node js , that's why we've choosen it over Django and Springboot. we used MySQL  as required in the project requirements, and strong support for complex queries.
 Our API was designed, tested, and documented in large part by Postman. Because of its clear UI, we were able to collaborate more easily, which accelerated the process of developing and testing APIs. The administrative tool for effectively maintaining the MySQL database was PHPMyAdmin.
-# **2.Database Design and Relationships**
+2.Database Design and Relationships
 We carefully designed the database schema with seven tables to accommodate the various features of EcoTrack. The relations and foreign keys were implemented to ensure data integrity. For instance, the relationship between the 'test' table (UserProfilesTable) and 'reports' table allows us to display the user name associated with a report.
 **# 3.Feature Implementation**
 Data Collection:
