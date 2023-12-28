@@ -1,24 +1,6 @@
 **# Project Description**
 Node.js, MySQL, Postman, and PHPMyAdmin were used in the development of EcoTrack, a comprehensive platform for environmental monitoring and reporting. A thorough explanation of the technologies employed, the development process, and the important choices made throughout EcoTrack's implementation are given in this part.
 
-**## Development Process**
-
-1.Technology Selection
-The choice of Node.js we've written before codes in node js , that's why we've choosen it over Django and Springboot. we used MySQL  as required in the project requirements, and strong support for complex queries.
-Our API was designed, tested, and documented in large part by Postman. Because of its clear UI, we were able to collaborate more easily, which accelerated the process of developing and testing APIs. The administrative tool for effectively maintaining the MySQL database was PHPMyAdmin.
-
-2.Database Design and Relationships
-We carefully designed the database schema with seven tables to accommodate the various features of EcoTrack. The relations and foreign keys were implemented to ensure data integrity. For instance, the relationship between the 'test' table (UserProfilesTable) and 'reports' table allows us to display the user name associated with a report.
-
-3.Feature Implementation
-Data Collection:
-Users can submit environmental data through various sources, and our implementation captures diverse data types, such as air quality, temperature.
-Certainly, I'll provide a more detailed documentation-style report, focusing on the development process, implementation details, and decision-making.
-
-EcoTrack Development Documentation
-Project Overview
-EcoTrack is a comprehensive environmental monitoring and reporting platform developed using Node.js, MySQL, Postman, and PHPMyAdmin. This section provides a detailed account of the development process, technologies used, and key decisions made during the implementation of EcoTrack.
-
 Development Process
 1. Technology Selection
 The choice of Node.js for backend development was motivated by its event-driven, non-blocking I/O model, making it suitable for a data-intensive application like EcoTrack. The decision to use MySQL as the relational database system was based on its robustness, ease of use, and strong support for complex queries.
